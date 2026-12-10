@@ -1,0 +1,18 @@
+# Database
+*.db
+*.sqlite
+
+# Maven build files
+target/
+
+# Eclipse generated files
+.classpath
+.project
+.settings/
+
+# IDE files
+.idea/
+.vscode/
+
+# Compiled Java files
+*.class
