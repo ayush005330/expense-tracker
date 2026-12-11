@@ -15,6 +15,7 @@ public class Main {
         while (true) {
 
             System.out.println("\n===== EXPENSE TRACKER =====");
+
             System.out.println("1. Add Expense");
             System.out.println("2. View Expenses");
             System.out.println("3. Update Expense");
@@ -30,23 +31,23 @@ public class Main {
             switch (choice) {
 
                 case 1:
-                    dao.addExpense();
+                    dao.addExpense(sc);
                     break;
 
                 case 2:
-                    System.out.println("View Expenses - Coming Soon");
+                    dao.viewExpenses();
                     break;
 
                 case 3:
-                    System.out.println("Update Expense - Coming Soon");
+                    dao.updateExpense(sc);
                     break;
 
                 case 4:
-                    System.out.println("Delete Expense - Coming Soon");
+                    dao.deleteExpense(sc);
                     break;
 
                 case 5:
-                    System.out.println("Total Expenses - Coming Soon");
+                    dao.totalExpenses();
                     break;
 
                 case 6:
